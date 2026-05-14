@@ -50,7 +50,7 @@ export default function DashboardPage() {
   };
 
   const statusColor = {
-    critical: "bg-red-600",
+    critical: "bg-red-500",
     warning: "bg-amber-500",
     normal: "bg-emerald-500",
   };
